@@ -1,54 +1,60 @@
+# Eduance — A Guided Learning App for New Programmers
 
-# Eduance
+**Flutter · Firebase · Dialogflow · YouTube integration**
 
-This is an educational app created by Gokul Eswaran and Kiran Vishwak for the national level Hackathon TekSpark'21 on 27/10/2021 hosted by Karpagam Institute of Technology, Coimbatore.
+Eduance was created by **Gokul Eswaran** and **Kiran Vishwak** for **TekSpark'21**, a national-level hackathon hosted by Karpagam Institute of Technology, Coimbatore (October 2021). The team received a **runner-up** award.
 
-## Objective
+## The problem
 
-The idea is to develop a one-stop app for new programmers to learn coding for free without much difficulty.
-The application has sophisticated roadmaps to help guide new programmers in choosing their paths and guide their learning. The application enables users to access the best curated online tutorials, coding questions, and projects. The application has an interactive UI for ease of access. Users can resume their ongoing course.  
+People getting started with programming face a fragmented learning experience: roadmaps, tutorials, exercises, and communities are scattered across many platforms. Eduance explores how to bring beginner-friendly learning paths together in one mobile application.
 
-## Screens
-<img src="Authentication.gif" height=400><img src="Home Screen.gif" height=400>
-<img src="Eduance Bot.gif" height=400>
-<img src="Youtube API.gif" height=400>
-<img src="Profile Page.gif" height=400>
+## What we built
 
+- Guided programming roadmaps and curated learning materials
+- Learning resources, coding questions, and project discovery
+- Embedded video playback via YouTube Player iFrame
+- Conversational learning support through Dialogflow integration
+- Firebase Authentication and Cloud Firestore integration
+- Learner-facing progress, authentication, and profile screens
 
-## Features
+## Product walkthrough
 
-- Added Youtube Player IFrame flutter plugin for playing or streaming YouTube videos inline using the official iFrame Player API.
+| Authentication | Home | Assistant |
+| --- | --- | --- |
+| <img src="Authentication.gif" width="200" alt="Eduance authentication screen" /> | <img src="Home Screen.gif" width="200" alt="Eduance home screen" /> | <img src="Eduance Bot.gif" width="200" alt="Eduance conversational assistant" /> |
 
-- Integrated Dialogflow chatbot which has natural language processing and it scrapes data from webpages.
+| Video learning | Profile |
+| --- | --- |
+| <img src="Youtube API.gif" width="200" alt="Embedded video learning" /> | <img src="Profile Page.gif" width="200" alt="Learner profile" /> |
 
-## Documentation
+## Technical stack
 
-[Flutter](https://flutter.dev/docs)
+| Layer | Technologies |
+| --- | --- |
+| Mobile application | Dart, Flutter |
+| Authentication | Firebase Authentication |
+| Data | Cloud Firestore |
+| Conversational support | Dialogflow |
+| Video learning | YouTube Player iFrame |
 
-[Firebase](https://firebase.google.com/docs)
+See [`pubspec.yaml`](pubspec.yaml) for the exact dependency versions used by this project.
 
-[DialogFlow](https://cloud.google.com/dialogflow/docs)
+## Getting started
 
-[Youtube Player IFrame](https://pub.dev/packages/youtube_player_iframe)
+This is a **2021 hackathon project** using older Flutter and Firebase dependencies; upgrading dependencies may be necessary on current SDKs.
 
-## Tech Stack
+```bash
+git clone https://github.com/GokZ465/Eduanceapp.git
+cd Eduanceapp
+flutter pub get
+flutter run
+```
 
-**Front End:**  Dart, Flutter
-<br>
-**Back End:** Firebase
-<br>
-**Database:** Firestore
-<br>
-**Authentication** FireAuth
-<br>
-**Technologies:** DialogFlow, Google Cloud
+A valid Firebase project and applicable platform configuration may be needed. Do not commit new credentials or production user data.
 
-## Authors
+## Team and attribution
 
-- [@Vishwak-Kiran](https://github.com/Vishwak-Kiran)
-- [@GokZ465](https://github.com/GokZ465)
+- [Gokul Eswaran](https://github.com/GokZ465)
+- [Kiran Vishwak](https://github.com/Vishwak-Kiran)
 
-
-## License
-
-This project is licensed under the MIT License.
+See the [MIT license](LICENSE). This was a hackathon prototype; claims about production-scale usage or learning outcomes are not independently established.
